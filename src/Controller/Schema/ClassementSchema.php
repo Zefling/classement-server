@@ -184,7 +184,7 @@ class ClassementSchema
         "realSize": { "type": "number", "minimum": 0 },
         "type": { "type": "string" },
         "date": { "type": "number", "minimum": 0 },
-        "title": { "type": "string", "maxLength": 100},
+        "title": { "type": "string", "maxLength": 200},
         "annotation": { "type": "string", "maxLength": 1000 },
         "bgColor": @@COLOR@@,
         "txtColor": @@COLOR@@,
